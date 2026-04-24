@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    background: url("img/fondo.png") no-repeat center center;
+    background-size: cover;
+    height: 400px;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+.hero h3 {
+    margin: 10px 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: brown;
+    color: white;
+    text-decoration: none;
+    border: 2px solid white;
+}
+
+/* SOBRE NOSOTROS */
+.about {
+    background-image: url('background.png');
+    background-size: cover;
+    color: white;
+    padding: 60px;
+    text-align: center;
+}
+
+/* PRODUCTOS */
+.products {
+    padding: 50px;
+    text-align: center;
+}
+
+/* USO DE INLINE-BLOCK */
+.product {
+    display: inline-block;
+    width: 250px;
+    margin: 15px;
+    padding: 20px;
+    border: 2px solid #ccc;
+}
+
+/* USO DE FLOAT */
+.product img {
+    width: 100%;
+    float: none; /* puedes cambiar a left si quieres probar */
+}
+
+/* CONTACTO */
+.contact {
+    background-color: #f4f4f4;
+    padding: 50px;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
